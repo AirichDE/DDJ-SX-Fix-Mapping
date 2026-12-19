@@ -1,0 +1,328 @@
+﻿Taste,Serato,Rekordbox5_6,MIDI,Rekordbox7,Wirkung,Typ
+Browse(Track/Folder Select),BROWSER drehen,Browse,B640,Browse,Bibliothek hoch/runter,Rotary
+Zoom,SHIFT+BROWSER drehen,Browse+Shift,B664,Browse+Shift,Bibliothek seitlich,Rotary
+Library Forward (Folder Open),BROWSER druecken,Browse+Press,9641,Browse+Press,Ordner oeffnen,Button
+Library Forward (Folder Open),BROWSER druecken,Browse+Press+Shift,9642,Browse+Press+Shift,Ordner oeffnen,Button
+Load to Deck / Instant Double (double click),LOAD,Load,9646/9647/9648/9649,Load,"Track laden, zweimal Instant Double",Button
+Sort by BPM,SHIFT+LOAD Deck 1: nach BPM sortieren,Load1+Shift,9658,Load1+Shift,Bibliothek nach BPM,Button
+Sort by SONG,SHIFT+LOAD Deck 2: nach Titel sortieren,Load2+Shift,9659,Load2+Shift,Bibliothek nach Titel,Button
+Sort by TRACK#,SHIFT+LOAD Deck 3: nach Tracknummer sortieren,Load3+Shift,9660,Load3+Shift,Bibliothek nach Tracknummer,Button
+Sort by ARTIST,SHIFT+LOAD Deck 4: nach Artist sortieren,Load4+Shift,9661,Load4+Shift,Bibliothek nach Artist,Button
+Library Back (Folder Close),BACK,Back,9665,Back,Ordner schliessen,Button
+Area (Change panel type from among several types),SHIFT+BACK: Ansicht wechseln,Back+Shift,9666,Back+Shift,Panel wechseln,Button
+Tag Track,LOAD PREPARE,LoadPrepare,9667,LoadPrepare,Track merken,Button
+Related Track,SHIFT+LOAD PREPARE,LoadPrepare+Shift,9668,LoadPrepare+Shift,Related Tracks,Button
+Play/Pause,PLAY/PAUSE,PlayPause,900B/910B/920B/930B,PlayPause,Play/Pause,Button
+Play/Pause,PLAY/PAUSE,PlayPause+Shift,9047/9147/9247/9347,PlayPause+Shift,Play/Pause,Button
+Cue Set/Play Cue Back,CUE,Cue,900C/910C/920C/930C,Cue,Cue setzen oder anspringen,Button
+Jump to track start,SHIFT+CUE: zum Trackanfang,Cue+Shift,9048/9148/9248/9348,Cue+Shift,Zum Trackanfang,Button
+Scratch,PLATTER Scratch,JogScratch,B022/B122/B222/B322,JogScratch,Scratchen bei Vinyl an,JogRotate
+Pitch Bend,PLATTER Jog,JogPitchBend,B023/B123/B223/B323,JogPitchBend,Pitch Bend,JogRotate
+Search,SHIFT+PLATTER: Skip,JogSearch,B01F/B11F/B21F/B31F,JogSearch,Im Track suchen,Difference
+Touch,PLATTER beruehren,JogTouch,9036/9136/9236/9336,JogTouch,Jog-Beruehrung,JogTouch
+Touch,PLATTER beruehren,JogTouch+Shift,9067/9167/9267/9367,JogTouch+Shift,Jog-Beruehrung,JogTouch
+Pitch Bend,Jog-Seite Pitch Bend,WheelPitchBend,B021/B121/B221/B321,WheelPitchBend,Pitch Bend an der Jog-Seite,JogRotate
+Pitch Bend,SHIFT+Jog-Seite,WheelSearch,B026/B126/B226/B326,WheelSearch,Suche an der Jog-Seite,JogRotate
+Tempo Control,TEMPO FADER,TempoSlider,B000/B100/B200/B300,TempoSlider,Tempo,KnobSliderHiRes
+Tempo Control,TEMPO FADER,TempoSlider+Shift,B005/B105/B205/B305,TempoSlider+Shift,Tempo,KnobSliderHiRes
+MasterTempo On/Off,KEYLOCK,KeyLock,901A/911A/921A/931A,KeyLock,Master Tempo / Key Lock,Button
+Tempo Range,SHIFT+KEYLOCK: Tempo Range,KeyLock+Shift,9060/9160/9260/9360,KeyLock+Shift,Tempo-Bereich,Button
+Needle Search slide(00-7f),NEEDLE SEARCH,NeedleSearch,B003/B103/B203/B303,NeedleSearch,Needle Search,Value
+Needle Search slide(00-7f),NEEDLE SEARCH,NeedleSearch+Shift,B028/B128/B228/B328,NeedleSearch+Shift,Needle Search,Value
+Select Deck,DECK SELECT,DeckSelect,9072/9172/9272/9372,DeckSelect,Deck 1/3 oder 2/4 waehlen,Button
+Sync On/Off,SYNC,Sync,9058/9158/9258/9358,Sync,Sync,Button
+Master On/Off,SHIFT+SYNC,Sync+Shift,905C/915C/925C/935C,Sync+Shift,Master-Deck,Button
+Auto Loop On/Off,AUTO LOOP,AutoLoop,9014/9114/9214/9314,AutoLoop,Auto Loop,Button
+Loop Active/Non active,SHIFT+AUTO LOOP,AutoLoop+Shift,9050/9150/9250/9350,AutoLoop+Shift,Loop aktiv,Button
+Loop Size Select (Half),1/2X,LoopHalf,9012/9112/9212/9312,LoopHalf,Loop halbieren,Button
+Loop Move left,SHIFT+1/2X,LoopHalf+Shift,9061/9161/9261/9361,LoopHalf+Shift,Loop nach links,Button
+Loop Size Select (Double),2X,LoopDouble,9013/9113/9213/9313,LoopDouble,Loop verdoppeln,Button
+Loop Move right,SHIFT+2X,LoopDouble+Shift,9062/9162/9262/9362,LoopDouble+Shift,Loop nach rechts,Button
+Loop in/Loop in adjust,IN,LoopIn,9010/9110/9210/9310,LoopIn,Loop In,Button
+RE-TRIGGER,SHIFT+IN,LoopIn+Shift,904C/914C/924C/934C,LoopIn+Shift,Retrigger,Button
+Loop out/Loop out adjust,OUT,LoopOut,9011/9111/9211/9311,LoopOut,Loop Out,Button
+Reloop/Exit,SHIFT+OUT,LoopOut+Shift,904D/914D/924D/934D,LoopOut+Shift,Reloop oder Exit,Button
+SLIP Reverse,CENSOR,Censor,9015/9115/9215/9315,Censor,Slip Reverse / Censor,Button
+Reverse,SHIFT+CENSOR,Censor+Shift,9038/9138/9238/9338,Censor+Shift,Reverse,Button
+indicator for Tempo down,TAKEOVER LED langsamer,TempoDown,9037/9037/9137/9237,TempoDown,LED Tempo zu langsam,Indicator
+indicator for Tempo up,TAKEOVER LED schneller,TempoUp,9034/9034/9134/9234,TempoUp,LED Tempo zu schnell,Indicator
+SLIP mode On/Off,SLIP,Slip,9040/9140/9240/9340,Slip,Slip,Button
+SLIP mode On/Off,SLIP,Slip+Shift,9063/9163/9263/9363,Slip+Shift,Slip,Button
+Vinyl Mode On/Off (for JOG),JOG MODE / VINYL,Vinyl,9017/9117/9217/9317,Vinyl,Vinyl-Modus,Button
+Beat Grid Adjust,GRID ADJUST,GridAdjust,9079/9179/9279/9379,GridAdjust,Beatgrid anpassen,Button
+Beat Adjust 1/2x,SHIFT+GRID ADJUST,GridAdjust+Shift,9064/9164/9264/9364,GridAdjust+Shift,Beatgrid 1/2,Button
+Beat Grid Slide,GRID SLIDE,GridSlide,900A/910A/920A/930A,GridSlide,Beatgrid verschieben,Button
+Beat Adjust 2x,SHIFT+GRID SLIDE,GridSlide+Shift,9065/9165/9265/9365,GridSlide+Shift,Beatgrid 2x,Button
+Shift,SHIFT,Shift,903F,Shift,Shift,Button
+Shift,SHIFT,Shift,913F,Shift,Shift,Button
+Shift,SHIFT,Shift,923F,Shift,Shift,Button
+Shift,SHIFT,Shift,933F,Shift,Shift,Button
+Crossfader,CROSSFADER,CrossFader,B61F,CrossFader,Crossfader,KnobSliderHiRes
+CH Fader,CHANNEL FADER,ChannelFader,B013/B113/B213/B313,ChannelFader,Kanalfader,KnobSliderHiRes
+CH Fader Start (PLAY),SHIFT+CHANNEL FADER hoch: Fader Start,ChannelFaderStartPlay,9066/9166/9266/9366,ChannelFaderStartPlay,Fader Start Play,Button
+CH Fader Start (CUE),SHIFT+CHANNEL FADER runter: Cue,ChannelFaderStartCue,9052/9152/9252/9352,ChannelFaderStartCue,Fader Start Cue,Button
+Gain,TRIM,Gain,B004/B104/B204/B304,Gain,Gain,KnobSliderHiRes
+EQ High,EQ HIGH,EQHigh,B007/B107/B207/B307,EQHigh,EQ High,KnobSliderHiRes
+EQ Mid,EQ MID,EQMid,B00B/B10B/B20B/B30B,EQMid,EQ Mid,KnobSliderHiRes
+EQ Low,EQ LOW,EQLow,B00F/B10F/B20F/B30F,EQLow,EQ Low,KnobSliderHiRes
+Headphone CUE On/Off,CUE Kopfhoerer,HeadphoneCue,9054/9154/9254/9354,HeadphoneCue,Kopfhoerer Cue,Button
+TAP BPM,SHIFT+CUE Kopfhoerer: Tap BPM,HeadphoneCue+Shift,9068/9168/9268/9368,HeadphoneCue+Shift,BPM antippen,Button
+Master CUE (All Headphone CUE valid/invalid) (no output),MASTER CUE,MasterCue,9663,MasterCue,Master Cue,Button
+Headphone CUE On/Off,SHIFT+MASTER CUE,MasterCue+Shift,9662,MasterCue+Shift,Sampler im Kopfhoerer,Button
+C.F.assign to deck Left,CROSSFADER ASSIGN A,CrossfaderAssign.A,9016/9116/9216/9316,CrossfaderAssign.A,Crossfader links,Button
+Through Crossfader,CROSSFADER ASSIGN THRU,CrossfaderAssign.Thru,901D/911D/921D/931D,CrossfaderAssign.Thru,Crossfader Thru,Button
+C.F.assign to deck Right,CROSSFADER ASSIGN B,CrossfaderAssign.B,9018/9118/9218/9318,CrossfaderAssign.B,Crossfader rechts,Button
+CH Level Indicator,Kanalpegel-LED,ChannelLevel,B002/B002/B102/B202,ChannelLevel,Pegelanzeige,Indicator
+Crossfader curve adjustment,CROSSFADER CURVE,CrossFaderCurve,B601,CrossFaderCurve,Crossfader-Kurve,KnobSliderHiRes
+Select INPUT to PC/PHONO/LINE,INPUT SELECT,InputSelect,9019/9119/9219/9319,InputSelect,Eingang PC,Button
+FX1-1 Effect Depth,FX1 KNOB 1,FX1-1,B402,FX1-1,Beat FX 1 Parameter 1,KnobSliderHiRes
+FX1-1 Effect Depth,FX1 KNOB 1,FX1-1+Shift,B412,FX1-1+Shift,Beat FX 1 Parameter 1,KnobSliderHiRes
+FX1-1 Effect On/Off,FX1 ON 1,FX1-1On,9447,FX1-1On,Beat FX 1 Slot 1 ein,Button
+FX select,SHIFT+FX1 ON 1: Effekt waehlen,FX1-1On+Shift,9463,FX1-1On+Shift,Beat FX 1 Slot 1 waehlen,Button
+FX1-2 Effect Depth,FX1 KNOB 2,FX1-2,B404,FX1-2,Beat FX 1 Parameter 2,KnobSliderHiRes
+FX1-2 Effect Depth,FX1 KNOB 2,FX1-2+Shift,B414,FX1-2+Shift,Beat FX 1 Parameter 2,KnobSliderHiRes
+FX1-2 Effect On/Off,FX1 ON 2,FX1-2On,9448,FX1-2On,Beat FX 1 Slot 2 ein,Button
+FX select/No function when single mode,SHIFT+FX1 ON 2: Effekt waehlen,FX1-2On+Shift,9464,FX1-2On+Shift,Beat FX 1 Slot 2 waehlen,Button
+FX1-3 Effect Depth,FX1 KNOB 3,FX1-3,B406,FX1-3,Beat FX 1 Parameter 3,KnobSliderHiRes
+FX1-3 Effect Depth,FX1 KNOB 3,FX1-3+Shift,B416,FX1-3+Shift,Beat FX 1 Parameter 3,KnobSliderHiRes
+FX1-3 Effect On/Off,FX1 ON 3,FX1-3On,9449,FX1-3On,Beat FX 1 Slot 3 ein,Button
+FX select/No function when single mode,SHIFT+FX1 ON 3: Effekt waehlen,FX1-3On+Shift,9465,FX1-3On+Shift,Beat FX 1 Slot 3 waehlen,Button
+FX1 Effect beat down/up,FX1 BEATS,FX1Beat,B400,FX1Beat,Beat FX 1 Beat,Rotary
+Select FX1 RELEASE FX type,SHIFT+FX1 BEATS,FX1Beat+Shift,B410,FX1Beat+Shift,Release FX Typ,Rotary
+FX1 RELEASE FX On,FX1 BEATS druecken,FX1Beat+Press,9443,FX1Beat+Press,Release FX,Button
+FX1 RELEASE FX On,FX1 BEATS druecken,FX1Beat+Press+Shift,9440,FX1Beat+Press+Shift,Release FX,Button
+FX1 Effect tap beat,FX1 TAP,FX1Tap,944A,FX1Tap,Beat antippen oder Auto,Button
+Select FX1 FX mode,SHIFT+FX1 TAP,FX1Tap+Shift,9466,FX1Tap+Shift,FX-Modus,Button
+FX2-1 Effect Depth,FX2 KNOB 1,FX2-1,B502,FX2-1,Beat FX 2 Parameter 1,KnobSliderHiRes
+FX2-1 Effect Depth,FX2 KNOB 1,FX2-1+Shift,B512,FX2-1+Shift,Beat FX 2 Parameter 1,KnobSliderHiRes
+FX2-1 Effect On/Off,FX2 ON 1,FX2-1On,9547,FX2-1On,Beat FX 2 Slot 1 ein,Button
+FX select,SHIFT+FX2 ON 1: Effekt waehlen,FX2-1On+Shift,9563,FX2-1On+Shift,Beat FX 2 Slot 1 waehlen,Button
+FX2-2 Effect Depth,FX2 KNOB 2,FX2-2,B504,FX2-2,Beat FX 2 Parameter 2,KnobSliderHiRes
+FX2-2 Effect Depth,FX2 KNOB 2,FX2-2+Shift,B514,FX2-2+Shift,Beat FX 2 Parameter 2,KnobSliderHiRes
+FX2-2 Effect On/Off,FX2 ON 2,FX2-2On,9548,FX2-2On,Beat FX 2 Slot 2 ein,Button
+FX select/No function when single mode,SHIFT+FX2 ON 2: Effekt waehlen,FX2-2On+Shift,9564,FX2-2On+Shift,Beat FX 2 Slot 2 waehlen,Button
+FX2-3 Effect Depth,FX2 KNOB 3,FX2-3,B506,FX2-3,Beat FX 2 Parameter 3,KnobSliderHiRes
+FX2-3 Effect Depth,FX2 KNOB 3,FX2-3+Shift,B516,FX2-3+Shift,Beat FX 2 Parameter 3,KnobSliderHiRes
+FX2-3 Effect On/Off,FX2 ON 3,FX2-3On,9549,FX2-3On,Beat FX 2 Slot 3 ein,Button
+FX select/No function when single mode,SHIFT+FX2 ON 3: Effekt waehlen,FX2-3On+Shift,9565,FX2-3On+Shift,Beat FX 2 Slot 3 waehlen,Button
+FX2 Effect beat down/up,FX2 BEATS,FX2Beat,B500,FX2Beat,Beat FX 2 Beat,Rotary
+Select FX2 RELEASE FX type,SHIFT+FX2 BEATS,FX2Beat+Shift,B510,FX2Beat+Shift,Release FX Typ,Rotary
+FX2 RELEASE FX On,FX2 BEATS druecken,FX2Beat+Press,9543,FX2Beat+Press,Release FX,Button
+FX2 RELEASE FX On,FX2 BEATS druecken,FX2Beat+Press+Shift,9540,FX2Beat+Press+Shift,Release FX,Button
+FX2 Effect tap beat,FX2 TAP,FX2Tap,954A,FX2Tap,Beat antippen oder Auto,Button
+Select FX2 FX mode,SHIFT+FX2 TAP,FX2Tap+Shift,9566,FX2Tap+Shift,FX-Modus,Button
+FX1 On/Off,FX1 ASSIGN Deck 1,FX1Assign1,964C,FX1Assign1,Beat FX 1 auf Deck 1,Button
+FX1 On/Off,FX1 ASSIGN Deck 1,FX1Assign1+Shift,9670,FX1Assign1+Shift,Beat FX 1 auf Deck 1,Button
+FX2 On/Off,FX2 ASSIGN Deck 1,FX2Assign1,9650,FX2Assign1,Beat FX 2 auf Deck 1,Button
+FX2 On/Off,FX2 ASSIGN Deck 1,FX2Assign1+Shift,9654,FX2Assign1+Shift,Beat FX 2 auf Deck 1,Button
+FX1 On/Off,FX1 ASSIGN Deck 2,FX1Assign2,964D,FX1Assign2,Beat FX 1 auf Deck 2,Button
+FX1 On/Off,FX1 ASSIGN Deck 2,FX1Assign2+Shift,9671,FX1Assign2+Shift,Beat FX 1 auf Deck 2,Button
+FX2 On/Off,FX2 ASSIGN Deck 2,FX2Assign2,9651,FX2Assign2,Beat FX 2 auf Deck 2,Button
+FX2 On/Off,FX2 ASSIGN Deck 2,FX2Assign2+Shift,9655,FX2Assign2+Shift,Beat FX 2 auf Deck 2,Button
+FX1 On/Off,FX1 ASSIGN Deck 3,FX1Assign3,964E,FX1Assign3,Beat FX 1 auf Deck 3,Button
+FX1 On/Off,FX1 ASSIGN Deck 3,FX1Assign3+Shift,9672,FX1Assign3+Shift,Beat FX 1 auf Deck 3,Button
+FX2 On/Off,FX2 ASSIGN Deck 3,FX2Assign3,9652,FX2Assign3,Beat FX 2 auf Deck 3,Button
+FX2 On/Off,FX2 ASSIGN Deck 3,FX2Assign3+Shift,9656,FX2Assign3+Shift,Beat FX 2 auf Deck 3,Button
+FX1 On/Off,FX1 ASSIGN Deck 4,FX1Assign4,964F,FX1Assign4,Beat FX 1 auf Deck 4,Button
+FX1 On/Off,FX1 ASSIGN Deck 4,FX1Assign4+Shift,9673,FX1Assign4+Shift,Beat FX 1 auf Deck 4,Button
+FX2 On/Off,FX2 ASSIGN Deck 4,FX2Assign4,9653,FX2Assign4,Beat FX 2 auf Deck 4,Button
+FX2 On/Off,FX2 ASSIGN Deck 4,FX2Assign4+Shift,9657,FX2Assign4+Shift,Beat FX 2 auf Deck 4,Button
+CH1 CFX Depth,FILTER CH1,CFXParameterCH1,B617,CFXParameterCH1,Color FX Kanal 1,KnobSliderHiRes
+CH1 CFX Depth,FILTER CH1 Mitte,CFXParameterCH1Center,9674,CFXParameterCH1Center,Color FX Kanal 1 Mitte,Button
+CH2 CFX Depth,FILTER CH2,CFXParameterCH2,B618,CFXParameterCH2,Color FX Kanal 2,KnobSliderHiRes
+CH2 CFX Depth,FILTER CH2 Mitte,CFXParameterCH2Center,9675,CFXParameterCH2Center,Color FX Kanal 2 Mitte,Button
+CH3 CFX Depth,FILTER CH3,CFXParameterCH3,B619,CFXParameterCH3,Color FX Kanal 3,KnobSliderHiRes
+CH3 CFX Depth,FILTER CH3 Mitte,CFXParameterCH3Center,9676,CFXParameterCH3Center,Color FX Kanal 3 Mitte,Button
+CH4 CFX Depth,FILTER CH4,CFXParameterCH4,B61A,CFXParameterCH4,Color FX Kanal 4,KnobSliderHiRes
+CH4 CFX Depth,FILTER CH4 Mitte,CFXParameterCH4Center,9677,CFXParameterCH4Center,Color FX Kanal 4 Mitte,Button
+PAD 1,HOT CUE Pad 1,PAD1.HotCue.Call,9700/9800/9900/9A00,PAD1.HotCue.Call,Hot Cue 1 setzen oder anspringen,Pad
+PAD 1,SHIFT+HOT CUE Pad 1: Cue loeschen,PAD1.HotCue.Delete,9708/9808/9908/9A08,PAD1.HotCue.Delete,Hot Cue 1 loeschen,Pad
+PAD 1,ROLL Pad 1,PAD1.PadFx1,9710/9810/9910/9A10,PAD1.PadFx1,Pad FX1 Slot 1,Pad
+PAD 1,SHIFT+ROLL Pad 1,PAD1_PadFx1+Shift,9718/9818/9918/9A18,PAD1_PadFx1+Shift,Pad FX1 Slot 1,Pad
+PAD 1,SLICER Pad 1,PAD1.Slicer,9720/9820/9920/9A20,PAD1.Slicer,Slicer Abschnitt 1,Pad
+PAD 1,SHIFT+SLICER Pad 1,PAD1_Slicer+Shift,9728/9828/9928/9A28,PAD1_Slicer+Shift,Slicer Abschnitt 1,Pad
+PAD 1,SAMPLER Pad 1,PAD1.Sampler.Start,9730/9830/9930/9A30,PAD1.Sampler.Start,Sample Slot 1 starten,Pad
+PAD 1,SHIFT+SAMPLER Pad 1: stoppen,PAD1.Sampler.Stop,9738/9838/9938/9A38,PAD1.Sampler.Stop,Sample Slot 1 stoppen,Pad
+PAD 1,SHIFT+HOT CUE Pad 1,PAD1.BeatJump,9740/9840/9940/9A40,PAD1.BeatJump,Beat Jump Pad 1,Pad
+PAD 1,SHIFT+SHIFT+HOT CUE Pad 1,PAD1_BeatJump+Shift,9748/9848/9948/9A48,PAD1_BeatJump+Shift,Beat Jump Pad 1,Pad
+PAD 1,SHIFT+ROLL Pad 1,PAD1.PadFx2,9750/9850/9950/9A50,PAD1.PadFx2,Pad FX2 Slot 1,Pad
+PAD 1,SHIFT+SHIFT+ROLL Pad 1,PAD1_PadFx2+Shift,9758/9858/9958/9A58,PAD1_PadFx2+Shift,Pad FX2 Slot 1,Pad
+PAD 1,SHIFT+SLICER Pad 1,PAD1.SlicerLoop,9760/9860/9960/9A60,PAD1.SlicerLoop,Slicer Loop Pad 1,Pad
+PAD 1,SHIFT+SHIFT+SLICER Pad 1,PAD1_SlicerLoop+Shift,9768/9868/9968/9A68,PAD1_SlicerLoop+Shift,Slicer Loop Pad 1,Pad
+PAD 1,SAMPLER lang Pad 1,PAD1.VelocitySampler.Start,9770/9870/9970/9A70,PAD1.VelocitySampler.Start,Sample Slot 1 mit Anschlag,Pad
+PAD 1,SAMPLER lang Pad 1 Anschlag,PAD1.VelocitySampler.Level,B730/B830/B930/BA30,PAD1.VelocitySampler.Level,Sample Slot 1 Lautstaerke,Value
+PAD 1,SHIFT+SAMPLER lang Pad 1,PAD1.VelocitySampler.Stop,9778/9878/9978/9A78,PAD1.VelocitySampler.Stop,Sample Slot 1 stoppen,Pad
+PAD 2,HOT CUE Pad 2,PAD2.HotCue.Call,9701/9801/9901/9A01,PAD2.HotCue.Call,Hot Cue 2 setzen oder anspringen,Pad
+PAD 2,SHIFT+HOT CUE Pad 2: Cue loeschen,PAD2.HotCue.Delete,9709/9809/9909/9A09,PAD2.HotCue.Delete,Hot Cue 2 loeschen,Pad
+PAD 2,ROLL Pad 2,PAD2.PadFx1,9711/9811/9911/9A11,PAD2.PadFx1,Pad FX1 Slot 2,Pad
+PAD 2,SHIFT+ROLL Pad 2,PAD2_PadFx1+Shift,9719/9819/9919/9A19,PAD2_PadFx1+Shift,Pad FX1 Slot 2,Pad
+PAD 2,SLICER Pad 2,PAD2.Slicer,9721/9821/9921/9A21,PAD2.Slicer,Slicer Abschnitt 2,Pad
+PAD 2,SHIFT+SLICER Pad 2,PAD2_Slicer+Shift,9729/9829/9929/9A29,PAD2_Slicer+Shift,Slicer Abschnitt 2,Pad
+PAD 2,SAMPLER Pad 2,PAD2.Sampler.Start,9731/9831/9931/9A31,PAD2.Sampler.Start,Sample Slot 2 starten,Pad
+PAD 2,SHIFT+SAMPLER Pad 2: stoppen,PAD2.Sampler.Stop,9739/9839/9939/9A39,PAD2.Sampler.Stop,Sample Slot 2 stoppen,Pad
+PAD 2,SHIFT+HOT CUE Pad 2,PAD2.BeatJump,9741/9841/9941/9A41,PAD2.BeatJump,Beat Jump Pad 2,Pad
+PAD 2,SHIFT+SHIFT+HOT CUE Pad 2,PAD2_BeatJump+Shift,9749/9849/9949/9A49,PAD2_BeatJump+Shift,Beat Jump Pad 2,Pad
+PAD 2,SHIFT+ROLL Pad 2,PAD2.PadFx2,9751/9851/9951/9A51,PAD2.PadFx2,Pad FX2 Slot 2,Pad
+PAD 2,SHIFT+SHIFT+ROLL Pad 2,PAD2_PadFx2+Shift,9759/9859/9959/9A59,PAD2_PadFx2+Shift,Pad FX2 Slot 2,Pad
+PAD 2,SHIFT+SLICER Pad 2,PAD2.SlicerLoop,9761/9861/9961/9A61,PAD2.SlicerLoop,Slicer Loop Pad 2,Pad
+PAD 2,SHIFT+SHIFT+SLICER Pad 2,PAD2_SlicerLoop+Shift,9769/9869/9969/9A69,PAD2_SlicerLoop+Shift,Slicer Loop Pad 2,Pad
+PAD 2,SAMPLER lang Pad 2,PAD2.VelocitySampler.Start,9771/9871/9971/9A71,PAD2.VelocitySampler.Start,Sample Slot 2 mit Anschlag,Pad
+PAD 2,SAMPLER lang Pad 2 Anschlag,PAD2.VelocitySampler.Level,B731/B831/B931/BA31,PAD2.VelocitySampler.Level,Sample Slot 2 Lautstaerke,Value
+PAD 2,SHIFT+SAMPLER lang Pad 2,PAD2.VelocitySampler.Stop,9779/9879/9979/9A79,PAD2.VelocitySampler.Stop,Sample Slot 2 stoppen,Pad
+PAD 3,HOT CUE Pad 3,PAD3.HotCue.Call,9702/9802/9902/9A02,PAD3.HotCue.Call,Hot Cue 3 setzen oder anspringen,Pad
+PAD 3,SHIFT+HOT CUE Pad 3: Cue loeschen,PAD3.HotCue.Delete,970A/980A/990A/9A0A,PAD3.HotCue.Delete,Hot Cue 3 loeschen,Pad
+PAD 3,ROLL Pad 3,PAD3.PadFx1,9712/9812/9912/9A12,PAD3.PadFx1,Pad FX1 Slot 3,Pad
+PAD 3,SHIFT+ROLL Pad 3,PAD3_PadFx1+Shift,971A/981A/991A/9A1A,PAD3_PadFx1+Shift,Pad FX1 Slot 3,Pad
+PAD 3,SLICER Pad 3,PAD3.Slicer,9722/9822/9922/9A22,PAD3.Slicer,Slicer Abschnitt 3,Pad
+PAD 3,SHIFT+SLICER Pad 3,PAD3_Slicer+Shift,972A/982A/992A/9A2A,PAD3_Slicer+Shift,Slicer Abschnitt 3,Pad
+PAD 3,SAMPLER Pad 3,PAD3.Sampler.Start,9732/9832/9932/9A32,PAD3.Sampler.Start,Sample Slot 3 starten,Pad
+PAD 3,SHIFT+SAMPLER Pad 3: stoppen,PAD3.Sampler.Stop,973A/983A/993A/9A3A,PAD3.Sampler.Stop,Sample Slot 3 stoppen,Pad
+PAD 3,SHIFT+HOT CUE Pad 3,PAD3.BeatJump,9742/9842/9942/9A42,PAD3.BeatJump,Beat Jump Pad 3,Pad
+PAD 3,SHIFT+SHIFT+HOT CUE Pad 3,PAD3_BeatJump+Shift,974A/984A/994A/9A4A,PAD3_BeatJump+Shift,Beat Jump Pad 3,Pad
+PAD 3,SHIFT+ROLL Pad 3,PAD3.PadFx2,9752/9852/9952/9A52,PAD3.PadFx2,Pad FX2 Slot 3,Pad
+PAD 3,SHIFT+SHIFT+ROLL Pad 3,PAD3_PadFx2+Shift,975A/985A/995A/9A5A,PAD3_PadFx2+Shift,Pad FX2 Slot 3,Pad
+PAD 3,SHIFT+SLICER Pad 3,PAD3.SlicerLoop,9762/9862/9962/9A62,PAD3.SlicerLoop,Slicer Loop Pad 3,Pad
+PAD 3,SHIFT+SHIFT+SLICER Pad 3,PAD3_SlicerLoop+Shift,976A/986A/996A/9A6A,PAD3_SlicerLoop+Shift,Slicer Loop Pad 3,Pad
+PAD 3,SAMPLER lang Pad 3,PAD3.VelocitySampler.Start,9772/9872/9972/9A72,PAD3.VelocitySampler.Start,Sample Slot 3 mit Anschlag,Pad
+PAD 3,SAMPLER lang Pad 3 Anschlag,PAD3.VelocitySampler.Level,B732/B832/B932/BA32,PAD3.VelocitySampler.Level,Sample Slot 3 Lautstaerke,Value
+PAD 3,SHIFT+SAMPLER lang Pad 3,PAD3.VelocitySampler.Stop,977A/987A/997A/9A7A,PAD3.VelocitySampler.Stop,Sample Slot 3 stoppen,Pad
+PAD 4,HOT CUE Pad 4,PAD4.HotCue.Call,9703/9803/9903/9A03,PAD4.HotCue.Call,Hot Cue 4 setzen oder anspringen,Pad
+PAD 4,SHIFT+HOT CUE Pad 4: Cue loeschen,PAD4.HotCue.Delete,970B/980B/990B/9A0B,PAD4.HotCue.Delete,Hot Cue 4 loeschen,Pad
+PAD 4,ROLL Pad 4,PAD4.PadFx1,9713/9813/9913/9A13,PAD4.PadFx1,Pad FX1 Slot 4,Pad
+PAD 4,SHIFT+ROLL Pad 4,PAD4_PadFx1+Shift,971B/981B/991B/9A1B,PAD4_PadFx1+Shift,Pad FX1 Slot 4,Pad
+PAD 4,SLICER Pad 4,PAD4.Slicer,9723/9823/9923/9A23,PAD4.Slicer,Slicer Abschnitt 4,Pad
+PAD 4,SHIFT+SLICER Pad 4,PAD4_Slicer+Shift,972B/982B/992B/9A2B,PAD4_Slicer+Shift,Slicer Abschnitt 4,Pad
+PAD 4,SAMPLER Pad 4,PAD4.Sampler.Start,9733/9833/9933/9A33,PAD4.Sampler.Start,Sample Slot 4 starten,Pad
+PAD 4,SHIFT+SAMPLER Pad 4: stoppen,PAD4.Sampler.Stop,973B/983B/993B/9A3B,PAD4.Sampler.Stop,Sample Slot 4 stoppen,Pad
+PAD 4,SHIFT+HOT CUE Pad 4,PAD4.BeatJump,9743/9843/9943/9A43,PAD4.BeatJump,Beat Jump Pad 4,Pad
+PAD 4,SHIFT+SHIFT+HOT CUE Pad 4,PAD4_BeatJump+Shift,974B/984B/994B/9A4B,PAD4_BeatJump+Shift,Beat Jump Pad 4,Pad
+PAD 4,SHIFT+ROLL Pad 4,PAD4.PadFx2,9753/9853/9953/9A53,PAD4.PadFx2,Pad FX2 Slot 4,Pad
+PAD 4,SHIFT+SHIFT+ROLL Pad 4,PAD4_PadFx2+Shift,975B/985B/995B/9A5B,PAD4_PadFx2+Shift,Pad FX2 Slot 4,Pad
+PAD 4,SHIFT+SLICER Pad 4,PAD4.SlicerLoop,9763/9863/9963/9A63,PAD4.SlicerLoop,Slicer Loop Pad 4,Pad
+PAD 4,SHIFT+SHIFT+SLICER Pad 4,PAD4_SlicerLoop+Shift,976B/986B/996B/9A6B,PAD4_SlicerLoop+Shift,Slicer Loop Pad 4,Pad
+PAD 4,SAMPLER lang Pad 4,PAD4.VelocitySampler.Start,9773/9873/9973/9A73,PAD4.VelocitySampler.Start,Sample Slot 4 mit Anschlag,Pad
+PAD 4,SAMPLER lang Pad 4 Anschlag,PAD4.VelocitySampler.Level,B733/B833/B933/BA33,PAD4.VelocitySampler.Level,Sample Slot 4 Lautstaerke,Value
+PAD 4,SHIFT+SAMPLER lang Pad 4,PAD4.VelocitySampler.Stop,977B/987B/997B/9A7B,PAD4.VelocitySampler.Stop,Sample Slot 4 stoppen,Pad
+PAD 5,HOT CUE Pad 5,PAD5.HotCue.Call,9704/9804/9904/9A04,PAD5.HotCue.Call,Hot Cue 5 setzen oder anspringen,Pad
+PAD 5,SHIFT+HOT CUE Pad 5: Cue loeschen,PAD5.HotCue.Delete,970C/980C/990C/9A0C,PAD5.HotCue.Delete,Hot Cue 5 loeschen,Pad
+PAD 5,ROLL Pad 5,PAD5.PadFx1,9714/9814/9914/9A14,PAD5.PadFx1,Pad FX1 Slot 5,Pad
+PAD 5,SHIFT+ROLL Pad 5,PAD5_PadFx1+Shift,971C/981C/991C/9A1C,PAD5_PadFx1+Shift,Pad FX1 Slot 5,Pad
+PAD 5,SLICER Pad 5,PAD5.Slicer,9724/9824/9924/9A24,PAD5.Slicer,Slicer Abschnitt 5,Pad
+PAD 5,SHIFT+SLICER Pad 5,PAD5.Slicer.ShiftRangeLeft,972C/982C/992C/9A2C,PAD5.Slicer.ShiftRangeLeft,Slicer Abschnitt 5,Pad
+PAD 5,SAMPLER Pad 5,PAD5.Sampler.Start,9734/9834/9934/9A34,PAD5.Sampler.Start,Sample Slot 5 starten,Pad
+PAD 5,SHIFT+SAMPLER Pad 5: stoppen,PAD5.Sampler.Stop,973C/983C/993C/9A3C,PAD5.Sampler.Stop,Sample Slot 5 stoppen,Pad
+PAD 5,SHIFT+HOT CUE Pad 5,PAD5.BeatJump,9744/9844/9944/9A44,PAD5.BeatJump,Beat Jump Pad 5,Pad
+PAD 5,SHIFT+SHIFT+HOT CUE Pad 5,PAD5_BeatJump+Shift,974C/984C/994C/9A4C,PAD5_BeatJump+Shift,Beat Jump Pad 5,Pad
+PAD 5,SHIFT+ROLL Pad 5,PAD5.PadFx2,9754/9854/9954/9A54,PAD5.PadFx2,Pad FX2 Slot 5,Pad
+PAD 5,SHIFT+SHIFT+ROLL Pad 5,PAD5_PadFx2+Shift,975C/985C/995C/9A5C,PAD5_PadFx2+Shift,Pad FX2 Slot 5,Pad
+PAD 5,SHIFT+SLICER Pad 5,PAD5.SlicerLoop,9764/9864/9964/9A64,PAD5.SlicerLoop,Slicer Loop Pad 5,Pad
+PAD 5,SHIFT+SHIFT+SLICER Pad 5,PAD5_SlicerLoop+Shift,976C/986C/996C/9A6C,PAD5_SlicerLoop+Shift,Slicer Loop Pad 5,Pad
+PAD 5,SAMPLER lang Pad 5,PAD5.VelocitySampler.Start,9774/9874/9974/9A74,PAD5.VelocitySampler.Start,Sample Slot 5 mit Anschlag,Pad
+PAD 5,SAMPLER lang Pad 5 Anschlag,PAD5.VelocitySampler.Level,B734/B834/B934/BA34,PAD5.VelocitySampler.Level,Sample Slot 5 Lautstaerke,Value
+PAD 5,SHIFT+SAMPLER lang Pad 5,PAD5.VelocitySampler.Stop,977C/987C/997C/9A7C,PAD5.VelocitySampler.Stop,Sample Slot 5 stoppen,Pad
+PAD 6,HOT CUE Pad 6,PAD6.HotCue.Call,9705/9805/9905/9A05,PAD6.HotCue.Call,Hot Cue 6 setzen oder anspringen,Pad
+PAD 6,SHIFT+HOT CUE Pad 6: Cue loeschen,PAD6.HotCue.Delete,970D/980D/990D/9A0D,PAD6.HotCue.Delete,Hot Cue 6 loeschen,Pad
+PAD 6,ROLL Pad 6,PAD6.PadFx1,9715/9815/9915/9A15,PAD6.PadFx1,Pad FX1 Slot 6,Pad
+PAD 6,SHIFT+ROLL Pad 6,PAD6_PadFx1+Shift,971D/981D/991D/9A1D,PAD6_PadFx1+Shift,Pad FX1 Slot 6,Pad
+PAD 6,SLICER Pad 6,PAD6.Slicer,9725/9825/9925/9A25,PAD6.Slicer,Slicer Abschnitt 6,Pad
+PAD 6,SHIFT+SLICER Pad 6,PAD5.Slicer.ShiftRangeRight,972D/982D/992D/9A2D,PAD5.Slicer.ShiftRangeRight,Slicer Abschnitt 6,Pad
+PAD 6,SAMPLER Pad 6,PAD6.Sampler.Start,9735/9835/9935/9A35,PAD6.Sampler.Start,Sample Slot 6 starten,Pad
+PAD 6,SHIFT+SAMPLER Pad 6: stoppen,PAD6.Sampler.Stop,973D/983D/993D/9A3D,PAD6.Sampler.Stop,Sample Slot 6 stoppen,Pad
+PAD 6,SHIFT+HOT CUE Pad 6,PAD6.BeatJump,9745/9845/9945/9A45,PAD6.BeatJump,Beat Jump Pad 6,Pad
+PAD 6,SHIFT+SHIFT+HOT CUE Pad 6,PAD6_BeatJump+Shift,974D/984D/994D/9A4D,PAD6_BeatJump+Shift,Beat Jump Pad 6,Pad
+PAD 6,SHIFT+ROLL Pad 6,PAD6.PadFx2,9755/9855/9955/9A55,PAD6.PadFx2,Pad FX2 Slot 6,Pad
+PAD 6,SHIFT+SHIFT+ROLL Pad 6,PAD6_PadFx2+Shift,975D/985D/995D/9A5D,PAD6_PadFx2+Shift,Pad FX2 Slot 6,Pad
+PAD 6,SHIFT+SLICER Pad 6,PAD6.SlicerLoop,9765/9865/9965/9A65,PAD6.SlicerLoop,Slicer Loop Pad 6,Pad
+PAD 6,SHIFT+SHIFT+SLICER Pad 6,PAD6_SlicerLoop+Shift,976D/986D/996D/9A6D,PAD6_SlicerLoop+Shift,Slicer Loop Pad 6,Pad
+PAD 6,SAMPLER lang Pad 6,PAD6.VelocitySampler.Start,9775/9875/9975/9A75,PAD6.VelocitySampler.Start,Sample Slot 6 mit Anschlag,Pad
+PAD 6,SAMPLER lang Pad 6 Anschlag,PAD6.VelocitySampler.Level,B735/B835/B935/BA35,PAD6.VelocitySampler.Level,Sample Slot 6 Lautstaerke,Value
+PAD 6,SHIFT+SAMPLER lang Pad 6,PAD6.VelocitySampler.Stop,977D/987D/997D/9A7D,PAD6.VelocitySampler.Stop,Sample Slot 6 stoppen,Pad
+PAD 7,HOT CUE Pad 7,PAD7.HotCue.Call,9706/9806/9906/9A06,PAD7.HotCue.Call,Hot Cue 7 setzen oder anspringen,Pad
+PAD 7,SHIFT+HOT CUE Pad 7: Cue loeschen,PAD7.HotCue.Delete,970E/980E/990E/9A0E,PAD7.HotCue.Delete,Hot Cue 7 loeschen,Pad
+PAD 7,ROLL Pad 7,PAD7.PadFx1,9716/9816/9916/9A16,PAD7.PadFx1,Pad FX1 Slot 7,Pad
+PAD 7,SHIFT+ROLL Pad 7,PAD7_PadFx1+Shift,971E/981E/991E/9A1E,PAD7_PadFx1+Shift,Pad FX1 Slot 7,Pad
+PAD 7,SLICER Pad 7,PAD7.Slicer,9726/9826/9926/9A26,PAD7.Slicer,Slicer Abschnitt 7,Pad
+PAD 7,SHIFT+SLICER Pad 7,PAD7_Slicer+Shift,972E/982E/992E/9A2E,PAD7_Slicer+Shift,Slicer Abschnitt 7,Pad
+PAD 7,SAMPLER Pad 7,PAD7.Sampler.Start,9736/9836/9936/9A36,PAD7.Sampler.Start,Sample Slot 7 starten,Pad
+PAD 7,SHIFT+SAMPLER Pad 7: stoppen,PAD7.Sampler.Stop,973E/983E/993E/9A3E,PAD7.Sampler.Stop,Sample Slot 7 stoppen,Pad
+PAD 7,SHIFT+HOT CUE Pad 7,PAD7.BeatJump,9746/9846/9946/9A46,PAD7.BeatJump,Beat Jump Pad 7,Pad
+PAD 7,SHIFT+SHIFT+HOT CUE Pad 7,PAD7_BeatJump+Shift,974E/984E/994E/9A4E,PAD7_BeatJump+Shift,Beat Jump Pad 7,Pad
+PAD 7,SHIFT+ROLL Pad 7,PAD7.PadFx2,9756/9856/9956/9A56,PAD7.PadFx2,Pad FX2 Slot 7,Pad
+PAD 7,SHIFT+SHIFT+ROLL Pad 7,PAD7_PadFx2+Shift,975E/985E/995E/9A5E,PAD7_PadFx2+Shift,Pad FX2 Slot 7,Pad
+PAD 7,SHIFT+SLICER Pad 7,PAD7.SlicerLoop,9766/9866/9966/9A66,PAD7.SlicerLoop,Slicer Loop Pad 7,Pad
+PAD 7,SHIFT+SHIFT+SLICER Pad 7,PAD7_SlicerLoop+Shift,976E/986E/996E/9A6E,PAD7_SlicerLoop+Shift,Slicer Loop Pad 7,Pad
+PAD 7,SAMPLER lang Pad 7,PAD7.VelocitySampler.Start,9776/9876/9976/9A76,PAD7.VelocitySampler.Start,Sample Slot 7 mit Anschlag,Pad
+PAD 7,SAMPLER lang Pad 7 Anschlag,PAD7.VelocitySampler.Level,B736/B836/B936/BA36,PAD7.VelocitySampler.Level,Sample Slot 7 Lautstaerke,Value
+PAD 7,SHIFT+SAMPLER lang Pad 7,PAD7.VelocitySampler.Stop,977E/987E/997E/9A7E,PAD7.VelocitySampler.Stop,Sample Slot 7 stoppen,Pad
+PAD 8,HOT CUE Pad 8,PAD8.HotCue.Call,9707/9807/9907/9A07,PAD8.HotCue.Call,Hot Cue 8 setzen oder anspringen,Pad
+PAD 8,SHIFT+HOT CUE Pad 8: Cue loeschen,PAD8.HotCue.Delete,970F/980F/990F/9A0F,PAD8.HotCue.Delete,Hot Cue 8 loeschen,Pad
+PAD 8,ROLL Pad 8,PAD8.PadFx1,9717/9817/9917/9A17,PAD8.PadFx1,Pad FX1 Slot 8,Pad
+PAD 8,SHIFT+ROLL Pad 8,PAD8_PadFx1+Shift,971F/981F/991F/9A1F,PAD8_PadFx1+Shift,Pad FX1 Slot 8,Pad
+PAD 8,SLICER Pad 8,PAD8.Slicer,9727/9827/9927/9A27,PAD8.Slicer,Slicer Abschnitt 8,Pad
+PAD 8,SHIFT+SLICER Pad 8,PAD8_Slicer+Shift,972F/982F/992F/9A2F,PAD8_Slicer+Shift,Slicer Abschnitt 8,Pad
+PAD 8,SAMPLER Pad 8,PAD8.Sampler.Start,9737/9837/9937/9A37,PAD8.Sampler.Start,Sample Slot 8 starten,Pad
+PAD 8,SHIFT+SAMPLER Pad 8: stoppen,PAD8.Sampler.Stop,973F/983F/993F/9A3F,PAD8.Sampler.Stop,Sample Slot 8 stoppen,Pad
+PAD 8,SHIFT+HOT CUE Pad 8,PAD8.BeatJump,9747/9847/9947/9A47,PAD8.BeatJump,Beat Jump Pad 8,Pad
+PAD 8,SHIFT+SHIFT+HOT CUE Pad 8,PAD8_BeatJump+Shift,974F/984F/994F/9A4F,PAD8_BeatJump+Shift,Beat Jump Pad 8,Pad
+PAD 8,SHIFT+ROLL Pad 8,PAD8.PadFx2,9757/9857/9957/9A57,PAD8.PadFx2,Pad FX2 Slot 8,Pad
+PAD 8,SHIFT+SHIFT+ROLL Pad 8,PAD8_PadFx2+Shift,975F/985F/995F/9A5F,PAD8_PadFx2+Shift,Pad FX2 Slot 8,Pad
+PAD 8,SHIFT+SLICER Pad 8,PAD8.SlicerLoop,9767/9867/9967/9A67,PAD8.SlicerLoop,Slicer Loop Pad 8,Pad
+PAD 8,SHIFT+SHIFT+SLICER Pad 8,PAD8_SlicerLoop+Shift,976F/986F/996F/9A6F,PAD8_SlicerLoop+Shift,Slicer Loop Pad 8,Pad
+PAD 8,SAMPLER lang Pad 8,PAD8.VelocitySampler.Start,9777/9877/9977/9A77,PAD8.VelocitySampler.Start,Sample Slot 8 mit Anschlag,Pad
+PAD 8,SAMPLER lang Pad 8 Anschlag,PAD8.VelocitySampler.Level,B737/B837/B937/BA37,PAD8.VelocitySampler.Level,Sample Slot 8 Lautstaerke,Value
+PAD 8,SHIFT+SAMPLER lang Pad 8,PAD8.VelocitySampler.Stop,977F/987F/997F/9A7F,PAD8.VelocitySampler.Stop,Sample Slot 8 stoppen,Pad
+HOT CUE Mode On/Off,HOT CUE,HotCueMode,901B/911B/921B/931B,HotCueMode,Pad-Modus Hot Cue,Button
+BEAT JUMP Mode On/Off,SHIFT+HOT CUE,HotCue+Shift,9069/9169/9269/9369,HotCue+Shift,Pad-Modus Beat Jump,Button
+PAD FX1 Mode On/Off,ROLL,PadFx1Mode,901E/911E/921E/931E,PadFx1Mode,Pad-Modus Pad FX1,Button
+PAD FX2 Mode On/Off,SHIFT+ROLL,PadFx1+Shift,906B/916B/926B/936B,PadFx1+Shift,Pad-Modus Pad FX2,Button
+SLICER Mode On/Off,SLICER,SlicerMode,9020/9120/9220/9320,SlicerMode,Pad-Modus Slicer,Button
+SLICER LOOP Mode On/Off,SHIFT+SLICER,Slicer+Shift,906D/916D/926D/936D,Slicer+Shift,Pad-Modus Slicer Loop,Button
+SAMPLER Mode On/Off,SAMPLER,SamplerMode,9022/9122/9222/9322,SamplerMode,Pad-Modus Sampler,Button
+Velocity Mode On/Off,SAMPLER lang druecken,Sampler+LongPress,9041/9141/9241/9341,Sampler+LongPress,Sampler mit Anschlagstaerke,Button
+Call Memory Cue (<),PARAMETER LEFT im HOT CUE,Parameter1Left_HotCue,9024/9124/9224/9324,Parameter1Left_HotCue,Call Memory Cue (<),Button
+No function assigned here,SHIFT+PARAMETER LEFT im HOT CUE,Parameter1Left_HotCue+Shift,9001/9101/9201/9301,Parameter1Left_HotCue+Shift,No function assigned here,Button
+Adjust Beat (down),PARAMETER LEFT im ROLL,Parameter1Left.PadFx1,9025/9125/9225/9325,Parameter1Left.PadFx1,Adjust Beat (down),Button
+No function assigned here,SHIFT+PARAMETER LEFT im ROLL,Parameter1Left_PadFx1+Shift,9002/9102/9202/9302,Parameter1Left_PadFx1+Shift,No function assigned here,Button
+Change Roll (down),PARAMETER LEFT im SLICER,Parameter1Left.Slicer,9026/9126/9226/9326,Parameter1Left.Slicer,Change Roll (down),Button
+Change Domain (down),SHIFT+PARAMETER LEFT im SLICER,Parameter2Left.Slicer,9003/9103/9203/9303,Parameter2Left.Slicer,Change Domain (down),Button
+Change Bank (down),PARAMETER LEFT im SAMPLER,Parameter1Left.Sampler.BankDown,9027/9127/9227/9327,Parameter1Left.Sampler.BankDown,Change Bank (down),Button
+No function assigned here,SHIFT+PARAMETER LEFT im SAMPLER,Parameter1Left_Sampler+Shift,9004/9104/9204/9304,Parameter1Left_Sampler+Shift,No function assigned here,Button
+Change Jump Range (1/2x),PARAMETER LEFT im Beat Jump,Parameter1Left.BeatJump,9028/9128/9228/9328,Parameter1Left.BeatJump,Change Jump Range (1/2x),Button
+Change Jump Range (1/16x),SHIFT+PARAMETER LEFT im Beat Jump,Parameter1Left_BeatJump+Shift,9005/9105/9205/9305,Parameter1Left_BeatJump+Shift,Change Jump Range (1/16x),Button
+Adjust Beat (down),PARAMETER LEFT in Pad FX2,Parameter1Left.PadFx2,9029/9129/9229/9329,Parameter1Left.PadFx2,Adjust Beat (down),Button
+No function assigned here,SHIFT+PARAMETER LEFT in Pad FX2,Parameter1Left_PadFx2+Shift,9006/9106/9206/9306,Parameter1Left_PadFx2+Shift,No function assigned here,Button
+Change Roll (down),PARAMETER LEFT im Slicer Loop,Parameter1Left.SlicerLoop,902A/912A/922A/932A,Parameter1Left.SlicerLoop,Change Roll (down),Button
+Change Domain (down),SHIFT+PARAMETER LEFT im Slicer Loop,Parameter2Left.SlicerLoop,9007/9107/9207/9307,Parameter2Left.SlicerLoop,Change Domain (down),Button
+Change Bank (down),PARAMETER LEFT im Velocity Sampler,Parameter1Left.VelocitySampler.BankDown,902B/912B/922B/932B,Parameter1Left.VelocitySampler.BankDown,Change Bank (down),Button
+No function assigned here,SHIFT+PARAMETER LEFT im Velocity Sampler,Parameter1Left_VelocitySampler+Shift,9008/9108/9208/9308,Parameter1Left_VelocitySampler+Shift,No function assigned here,Button
+Call Memory Cue (>),PARAMETER RIGHT im HOT CUE,Parameter1Right_HotCue,902C/912C/922C/932C,Parameter1Right_HotCue,Call Memory Cue (>),Button
+No function assigned here,SHIFT+PARAMETER RIGHT im HOT CUE,Parameter1Right_HotCue+Shift,9009/9109/9209/9309,Parameter1Right_HotCue+Shift,No function assigned here,Button
+Adjust Beat (up),PARAMETER RIGHT im ROLL,Parameter1Right.PadFx1,902D/912D/922D/932D,Parameter1Right.PadFx1,Adjust Beat (up),Button
+No function assigned here,SHIFT+PARAMETER RIGHT im ROLL,Parameter1Right_PadFx1+Shift,907A/917A/927A/937A,Parameter1Right_PadFx1+Shift,No function assigned here,Button
+Change Roll (up),PARAMETER RIGHT im SLICER,Parameter1Right.Slicer,902E/912E/922E/932E,Parameter1Right.Slicer,Change Roll (up),Button
+Change Domain (up),SHIFT+PARAMETER RIGHT im SLICER,Parameter2Right.Slicer,907B/917B/927B/937B,Parameter2Right.Slicer,Change Domain (up),Button
+Change Bank (up),PARAMETER RIGHT im SAMPLER,Parameter1Right.Sampler.BankUp,902F/912F/922F/932F,Parameter1Right.Sampler.BankUp,Change Bank (up),Button
+No function assigned here,SHIFT+PARAMETER RIGHT im SAMPLER,Parameter1Right_Sampler+Shift,907C/917C/927C/937C,Parameter1Right_Sampler+Shift,No function assigned here,Button
+Change Jump Range (2x),PARAMETER RIGHT im Beat Jump,Parameter1Right.BeatJump,9030/9130/9230/9330,Parameter1Right.BeatJump,Change Jump Range (2x),Button
+Change Jump Range (16x),SHIFT+PARAMETER RIGHT im Beat Jump,Parameter1Right_BeatJump+Shift,907D/917D/927D/937D,Parameter1Right_BeatJump+Shift,Change Jump Range (16x),Button
+Adjust Beat (up),PARAMETER RIGHT in Pad FX2,Parameter1Right.PadFx2,9031/9131/9231/9331,Parameter1Right.PadFx2,Adjust Beat (up),Button
+No function assigned here,SHIFT+PARAMETER RIGHT in Pad FX2,Parameter1Right_PadFx2+Shift,907E/917E/927E/937E,Parameter1Right_PadFx2+Shift,No function assigned here,Button
+Change Roll (up),PARAMETER RIGHT im Slicer Loop,Parameter1Right.SlicerLoop,9032/9132/9232/9332,Parameter1Right.SlicerLoop,Change Roll (up),Button
+Change Domain (up),SHIFT+PARAMETER RIGHT im Slicer Loop,Parameter1Right_SlicerLoop+Shift,907F/917F/927F/937F,Parameter1Right_SlicerLoop+Shift,Change Domain (up),Button
+Change Bank (up),PARAMETER RIGHT im Velocity Sampler,Parameter1Right.VelocitySampler.BankUp,9033/9133/9233/9333,Parameter1Right.VelocitySampler.BankUp,Change Bank (up),Button
+No function assigned here,SHIFT+PARAMETER RIGHT im Velocity Sampler,Parameter1Right_VelocitySampler+Shift,9000/9100/9200/9300,Parameter1Right_VelocitySampler+Shift,No function assigned here,Button
+Sampler Volume,SAMPLER VOLUME,SamplerVolume,B603,SamplerVolume,Sampler-Lautstaerke,KnobSliderHiRes
+Sampler Volume,SAMPLER VOLUME,SamplerVolume+Shift,B669,SamplerVolume+Shift,Sampler-Lautstaerke,KnobSlider
+Display FX panel (Type1-3) -> OFF -> ...(cyclic),PANEL SELECT,FxPanel,9678,FxPanel,FX-Panel,Button
+Display SAMPLER panel (Type1-3) -> OFF -> ...(cyclic),SHIFT+PANEL SELECT,FxPanel+Shift,9679,FxPanel+Shift,Sampler-Panel,Button
+LED State of the DECK 1/2/3/4,DECK-LED Zustand,DeckState,903C/913C/923C/933C,DeckState,Deck-LED,Button
+LED State of the DUAL DECK button (Deck1 and Deck3),DUAL DECK links,DualDeckState13,967A,DualDeckState13,Dual Deck 1 und 3,Button
+LED State of the DUAL DECK button (Deck2 and Deck4),DUAL DECK rechts,DualDeckState24,967B,DualDeckState24,Dual Deck 2 und 4,Button
+LED State of the Vinyl buttons,VINYL-LED Zustand,VinylState,903A/913A/923A/933A,VinylState,Vinyl-LED,Button
+SLIP on/off state for SLIP Mode Flashing,SLIP-LED,SlipStateForFlashing,903E/903E/913E/923E,SlipStateForFlashing,Slip blinkt,Indicator
+Trigger for Load illumination,Load-Beleuchtung,LoadedIndicator,9B00/9B01/9B02,LoadedIndicator,Track geladen,Indicator
+Playing States for the trigger for JOG illumination,Jog-Beleuchtung,JogPlayPauseIndicatorShort,BB00/BB01/BB02,JogPlayPauseIndicatorShort,Jog dreht bei Play,JogIndicator
+Trigger for ending illumination of playback,Trackende-Beleuchtung,EndWarningIndicator,9B04/9B05/9B06,EndWarningIndicator,Trackende,Indicator
+JogIndicatorInterval,Jog-Takt,JogIndicatorInterval,FFF1,JogIndicatorInterval,Jog-Anzeigeintervall,Parameter
+unused,Jog-Latenz,JogRatency,FFF2,JogRatency,ungenutzt,Parameter
+MidiOutInterval,MIDI-OUT-Takt,MidiOutInterval,FFF3,MidiOutInterval,LED-Intervall,Parameter
