@@ -1,77 +1,93 @@
-# Pioneer DDJ-SX Fix und Mapping fuer Rekordbox 7
+# Pioneer DDJ-SX Fix and Mapping for rekordbox 7
 
-By Daniel Airich
-Instagram: [@ravescanner](https://www.instagram.com/ravescanner/)
+By Daniel Airich  
+Instagram: [@ravescanner](https://www.instagram.com/ravescanner/)  
+Source: [github.com/AirichDE/DDJ-SX-Fix-Mapping](https://github.com/AirichDE/DDJ-SX-Fix-Mapping)
 
-Dieses Paket richtet den Pioneer DDJ-SX unter Windows fuer Rekordbox 7 ein.
+This project sets up a Pioneer DDJ-SX on Windows for rekordbox 7.
 
-Der Fix stellt die Rekordbox-Abbildung `PIONEER DDJ-SX.midi.csv` wieder her.
-Beim ersten Erkennen kann Rekordbox diese Benutzerdatei nur mit dem Kopf anlegen.
-Dann kommen Tasten, Drehregler und Fader nicht an.
+The fix restores the rekordbox mapping `PIONEER DDJ-SX.midi.csv`.
+On first detection, rekordbox can create that user file with only the header.
+Buttons, knobs, and faders then do nothing.
 
-## Voraussetzungen
+The source code is public. Anyone can read it, build it, and use it.
+
+## Requirements
 
 - Windows
-- Rekordbox 7
-- Plan Core, Creative oder Professional, auf diesem Computer aktiviert
-- Pioneer DDJ-SX Windows-Treiber 1.100
-- Firmware 1.07, falls das Geraet aelter ist
+- rekordbox 7
+- Core, Creative, or Professional plan, activated on this computer
+- Pioneer DDJ-SX Windows driver 1.100
+- Firmware 1.07, if the unit is older
 
-Der Free Plan steuert den DDJ-SX nicht.
-Der DDJ-SX ist kein Hardware-Unlock-Geraet.
+The Free plan cannot control the DDJ-SX.
+The DDJ-SX is not a Hardware Unlock device.
 
-## Installation
+## Install
 
-1. `DDJ-SX-Rekordbox-Setup.exe` aus dem Release starten
-   oder `DDJ-SX-Setup.bat` im entpackten Ordner.
-2. Administratorrechte bestaetigen.
-3. Falls der Treiber fehlt, die geoeffnete Pioneer-Seite nutzen.
-4. Rekordbox neu starten.
+1. Download `DDJ-SX-Rekordbox-Setup.exe` from the [latest release](https://github.com/AirichDE/DDJ-SX-Fix-Mapping/releases/latest).
+2. Start the installer.
+3. Click **Install mapping fix**.
+4. If the driver is missing, open the driver page from the installer.
+5. Restart rekordbox.
 
-## Danach in Rekordbox
+## After installation
 
-1. Mit dem bezahlten Plan anmelden und diesen Computer aktivieren.
-2. PERFORMANCE oeffnen.
-3. Audio auf `Pioneer DDJ_SX ASIO` stellen.
-4. KEY LOCK am linken Deck einschalten. Die Taste muss leuchten.
-5. PLAY auf Deck 1 druecken.
+1. Sign in with a paid plan and activate this computer.
+2. Open PERFORMANCE.
+3. Set audio to `Pioneer DDJ_SX ASIO`.
+4. Turn on KEY LOCK on the left deck. The button must be lit.
+5. Press PLAY on deck 1.
 
 ## Mapping
 
-Die Abbildung kommt aus der installierten Rekordbox-Version.
-Das Setup kopiert sie nach:
+The mapping comes from the installed rekordbox version.
+The installer copies it to:
 
 `%APPDATA%\Pioneer\rekordbox6\MidiMappings\PIONEER DDJ-SX.midi.csv`
 
-Die Namenstabelle `docs/umwandlung.csv` setzt die Serato-Tasten auf die Rekordbox-Funktionen.
-Die kurze Uebersicht steht in `docs/UMWANDLUNG.md`.
+`docs/MAPPING.md` is the English overview.
+`docs/umwandlung.csv` lists the Serato control names and the rekordbox functions.
 
-Wichtige Umwandlungen:
-
-| Taste | Serato | Rekordbox 7 |
+| Control | Serato | rekordbox 7 |
 | --- | --- | --- |
-| HOT CUE | Hot Cues | Hot Cue |
+| HOT CUE | Hot cues | Hot Cue |
 | SHIFT+HOT CUE | | Beat Jump |
-| ROLL | Loop Roll | Pad FX1 |
+| ROLL | Loop roll | Pad FX1 |
 | SHIFT+ROLL | | Pad FX2 |
 | SLICER | Slicer | Slicer |
 | SAMPLER | Samples | Sampler |
-| FX ON 1-3 | DJ-FX Slot | Beat FX Slot |
+| FX ON 1-3 | DJ-FX slot | Beat FX slot |
 | FILTER | Channel FX | Color FX |
-| PLAY, CUE, LOAD, Mixer | wie beschriftet | dieselbe Funktion |
+| PLAY, CUE, LOAD, mixer | as labeled | same function |
 
-## Treiber und Firmware
+## Driver and firmware
 
-Treiber und Firmware gehoeren zu Pioneer und sind in diesem Paket nicht enthalten.
+Driver and firmware belong to Pioneer and are not included.
 
-- Treiber 1.100: https://support.alphatheta.com/en-US/articles/22976875955609?product=4416570097177
+- Driver 1.100: https://support.alphatheta.com/en-US/articles/22976875955609?product=4416570097177
 - Firmware 1.07: https://support.alphatheta.com/en-US/articles/22976696032025
 - Instagram: https://www.instagram.com/ravescanner/
 
-Wenn das Geraet schon Firmware 1.07 hat, nicht erneut flashen.
+If the unit already has firmware 1.07, do not flash it again.
 
-## Was der Fix nicht macht
+## Build
 
-- Er aendert die Firmware nicht.
-- Er aendert Rekordbox nicht.
-- Er ersetzt keinen bezahlten Rekordbox-Plan.
+Windows with .NET Framework 4 is enough:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\build.ps1
+```
+
+The installer is written to `dist\DDJ-SX-Rekordbox-Setup.exe`.
+The installer source is `src\Program.cs`.
+
+## What this fix does not do
+
+- It does not change the firmware.
+- It does not change rekordbox.
+- It does not replace a paid rekordbox plan.
+
+## License
+
+MIT. See `LICENSE`.
